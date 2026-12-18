@@ -2,6 +2,8 @@
 
 Terraform module for deploying [Grafana Tempo](https://grafana.com/oss/tempo/) on AWS ECS Fargate with S3 backend and Cloud Map service discovery.
 
+Companion post: [Observability Without Kubernetes: Tempo on ECS](https://cloudless.sh/log/observability-architecture/) on the cloudless blog: the tracing stack this module deploys, and why Tempo needs only object storage.
+
 ## Features
 
 - **Grafana Tempo** on ECS Fargate (ARM64) — monolithic mode
@@ -309,3 +311,5 @@ OTEL_SERVICE_NAME=my-service
 ## License
 
 MIT
+
+<img src="https://ql4b.net/p.gif?s=readme&i=terraform-aws-ecs-tempo" width="1" height="1" alt="">
